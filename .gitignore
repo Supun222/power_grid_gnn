@@ -1,0 +1,17 @@
+# Raw datasets (link to PowerGraph in README instead)
+data/
+*.mat
+*.zip
+*.7z
+
+# Raw training outputs & checkpoints
+results/
+*.pt
+*.pth
+*.csv
+
+# Python / Jupyter / Environments
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
