@@ -21,7 +21,7 @@ Electrical grids are natural graphs (buses = nodes, transmission lines = edges).
 
 We evaluate three tiered graph-level binary classification architectures under identical training, validation, and test splits (2 message-passing layers, 32 hidden dimensions, ReLU, Dropout $0.2$, Global Mean Pooling, Adam optimizer at $lr = 0.001$, Binary Cross-Entropy loss):
 
-![Loading-Gated Edge-Aware GNN Architecture](assets/architecture_loading_gated_gnn.png)
+![Loading-Gated Edge-Aware GNN Architecture](assets/architecture_loading_gated_gnn.webp)
 
 1. **Baseline GCN (`GCNConv`)**
    - Uses grid connectivity and 3 bus (node) features: **Net Active Power**, **Net Apparent Power**, and **Voltage Magnitude**.
